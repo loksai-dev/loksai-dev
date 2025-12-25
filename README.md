@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <h1 align="center">Hi 👋 I'm Loksai Palyam</h1>
 <h3 align="center">Associate Engineer @ Virtusa | ML & GenAI Enthusiast</h3>
 
